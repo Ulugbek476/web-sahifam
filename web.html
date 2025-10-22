@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ulug'bek Sayti</title>
+  <style>
+    /* Umumiy dizayn */
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(180deg, #f5f7fb, #e6ebf5);
+      color: #1f2d3d;
+    }
+
+    /* Sarlavha */
+    header {
+      text-align: center;
+      padding: 40px 12px 20px;
+      background: linear-gradient(90deg, #0077ff, #5daaff);
+      color: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+    header p {
+      margin: 10px 0 0;
+      font-size: 16px;
+      opacity: 0.9;
+    }
+
+    /* Navigatsiya */
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      padding: 14px 0;
+      background: #ffffff;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    }
+    nav a {
+      text-decoration: none;
+      color: #2c3e50;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+    }
+    nav a:hover {
+      background: #0077ff;
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    /* Asosiy kontent */
+    .container {
+      max-width: 960px;
+      margin: 40px auto;
+      padding: 0 18px;
+    }
+    .page-title {
+      font-size: 28px;
+      color: #233142;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    /* Kartalar */
+    .card {
+      background: white;
+      border-left: 6px solid #0077ff;
+      padding: 24px;
+      margin: 18px 0;
+      border-radius: 10px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+      transition: all 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #0077ff;
+    }
+    .card p {
+      line-height: 1.6;
+      color: #34495e;
+    }
+    .card button {
+      margin-top: 10px;
+      background: #0077ff;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .card button:hover {
+      background: #005fd1;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 24px 0;
+      font-size: 14px;
+      color: #7f8c8d;
+      background: #ffffff;
+      box-shadow: 0 -1px 6px rgba(0,0,0,0.08);
+    }
+
+    /* Moslashuvchan dizayn */
+    @media (max-width: 600px) {
+      header h1 { font-size: 30px; }
+      .page-title { font-size: 22px; }
+      .card { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ulug'bek Sayti</h1>
+    <p>Bilim, Texnologiya va Dasturlash haqida</p>
+  </header>
+
+  <nav>
+    <a href="#">Bosh sahifa</a>
+    <a href="#">Biz haqimizda</a>
+    <a href="#">Xizmatlar</a>
+    <a href="#">Aloqa</a>
+  </nav>
+
+  <main class="container">
+    <h2 class="page-title">Xush kelibsiz!</h2>
+
+    <div class="card">
+      <h3>💡 Dasturlash kurslari</h3>
+      <p>
+        Biz sizga Python, HTML, CSS, va JavaScript kabi tillarni o‘rganishda yordam beramiz.
+        Onlayn darslar, amaliy loyihalar va sinovlar mavjud.
+      </p>
+      <button>Batafsil</button>
+    </div>
+
+    <div class="card">
+      <h3>🚀 Innovatsion loyihalar</h3>
+      <p>
+        Talabalar va yosh dasturchilar uchun startap loyihalarni yaratish imkoniyati.
+        G‘oyangizni biz bilan birgalikda amalga oshiring!
+      </p>
+      <button>Qo‘shilish</button>
+    </div>
+
+    <div class="card">
+      <h3>📞 Aloqa markazi</h3>
+      <p>
+        Savollaringiz bormi? Biz bilan quyidagi manzillar orqali bog‘laning:
+        <br><a>Email:</a href="https://t.me/ulugbek04_14_09">https://t.me/ulugbek04_14_09  <br><a>Telefon:</a> +998 90 123 45 67
+      </p>
+      <button>Yuborish</button>
+    </div>
+     <p>
+        
+     	<a href="https://t.me/ulugbek04_14_09">Murojat uchun tg</a>
+     </p>
+  </main>
+
+  <footer>
+    © 2025 Ulug'bek Sayti. Barcha huquqlar himoyalangan.
+  </footer>
+
+</body>
+</html>
